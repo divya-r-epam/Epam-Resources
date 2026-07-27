@@ -1,0 +1,35 @@
+{
+    "name": "trival",
+    "version": "1.0.0",
+    "description": "",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "dev": "vite",
+        "build:css": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css",
+        "build": "npm run build:css && tsc",
+        "build:minify": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --minify && tsc",
+        "build:ts": "tsc",
+        "watch:ts": "tsc --watch",
+        "watch:css": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch",
+        "lint": "eslint .",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "server": "node server/server.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@tailwindcss/cli": "^4.3.2",
+        "tailwindcss": "^4.3.2"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@types/node": "^26.1.1",
+        "eslint": "^10.7.0",
+        "prettier": "^3.9.6",
+        "typescript": "^7.0.2",
+        "vite": "^8.1.5"
+    }
+}

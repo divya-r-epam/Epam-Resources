@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "The Rise of Electric Supercars",
+    "excerpt": "How electric powertrains are redefining what it means to be a supercar in the modern era.",
+    "content": "The automotive industry is undergoing a seismic shift. Electric supercars are no longer a futuristic concept — they're here, and they're faster than ever. From the Rimac Nevera to the Lotus Evija, manufacturers are proving that sustainability and performance can coexist beautifully.",
+    "author": "James Rodriguez",
+    "date": "2024-03-15",
+    "category": "Technology",
+    "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 2,
+    "title": "Top 10 Luxury SUVs for 2024",
+    "excerpt": "Discover the most luxurious SUVs that combine comfort, style, and commanding road presence.",
+    "content": "The luxury SUV segment continues to grow with remarkable offerings. From the Rolls-Royce Cullinan to the Bentley Bentayga, these vehicles redefine what it means to travel in style. We've curated the top 10 luxury SUVs that deserve a spot in your garage this year.",
+    "author": "Sarah Mitchell",
+    "date": "2024-03-10",
+    "category": "Reviews",
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800",
+    "readTime": "8 min read"
+  },
+  {
+    "id": 3,
+    "title": "The Art of Car Detailing",
+    "excerpt": "Professional detailing secrets that will make your car look showroom-new every day.",
+    "content": "Car detailing is more than just a wash — it's an art form. From clay bar treatment to ceramic coatings, professional detailers use a variety of techniques to bring out the best in your vehicle's finish. Learn the secrets that keep luxury cars looking pristine.",
+    "author": "Michael Chen",
+    "date": "2024-03-05",
+    "category": "Maintenance",
+    "image": "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=800",
+    "readTime": "6 min read"
+  },
+  {
+    "id": 4,
+    "title": "Future of Autonomous Driving",
+    "excerpt": "Self-driving technology advances are reshaping the future of personal transportation.",
+    "content": "Autonomous driving technology has made incredible strides. Level 4 autonomy is now a reality in select cities, and major manufacturers are racing to bring fully autonomous vehicles to the mass market. We explore what this means for the future of driving.",
+    "author": "Elena Vasquez",
+    "date": "2024-02-28",
+    "category": "Technology",
+    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0637?w=800",
+    "readTime": "7 min read"
+  },
+  {
+    "id": 5,
+    "title": "Track Day Guide for Beginners",
+    "excerpt": "Everything you need to know before taking your performance car on a race track.",
+    "content": "Thinking about a track day? This comprehensive guide covers everything from choosing the right tires to understanding racing lines. Whether you drive a Miata or a GT3, track days are the ultimate way to experience your car's potential in a safe environment.",
+    "author": "James Rodriguez",
+    "date": "2024-02-20",
+    "category": "Lifestyle",
+    "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=800",
+    "readTime": "10 min read"
+  },
+  {
+    "id": 6,
+    "title": "Classic Cars That Appreciate in Value",
+    "excerpt": "Investment-grade classic cars that are worth adding to your collection today.",
+    "content": "Not all cars depreciate. Certain classic models have shown remarkable appreciation over the decades. From the Ferrari 250 GTO to the Porsche 964, these timeless machines are not just beautiful — they're smart investments.",
+    "author": "Sarah Mitchell",
+    "date": "2024-02-15",
+    "category": "Investment",
+    "image": "https://images.unsplash.com/photo-1514316454349-750a7fd3da3a?w=800",
+    "readTime": "6 min read"
+  }
+]

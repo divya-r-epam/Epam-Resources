@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "What financing options do you offer?",
+    "answer": "We offer flexible financing plans including 0% APR for qualified buyers, lease-to-own options, and partnerships with major auto lenders. Our finance team will work with you to find the best rates and terms for your budget."
+  },
+  {
+    "id": 2,
+    "question": "Do you offer test drives for all vehicles?",
+    "answer": "Yes! We encourage test drives for every vehicle in our inventory. You can schedule a test drive online or walk in during business hours. For high-performance vehicles, we require a valid driver's license and proof of insurance."
+  },
+  {
+    "id": 3,
+    "question": "What is your return or exchange policy?",
+    "answer": "We offer a 7-day money-back guarantee and a 30-day exchange policy on all certified pre-owned vehicles. New vehicles come with manufacturer warranty coverage. Contact our sales team for specific details."
+  },
+  {
+    "id": 4,
+    "question": "Do you ship vehicles internationally?",
+    "answer": "Absolutely! We ship worldwide through our trusted logistics partners. International shipping includes full insurance coverage, customs documentation assistance, and door-to-door delivery in most major cities."
+  },
+  {
+    "id": 5,
+    "question": "How do I schedule a service appointment?",
+    "answer": "You can book a service appointment through our website, by calling our service center, or through our mobile app. We offer pickup and delivery services for maintenance and repairs."
+  },
+  {
+    "id": 6,
+    "question": "What warranty coverage do your vehicles include?",
+    "answer": "New vehicles include the full manufacturer warranty. Our certified pre-owned vehicles come with a comprehensive 2-year/100,000-mile powertrain warranty. Extended warranty packages are also available for additional peace of mind."
+  }
+]

@@ -1,0 +1,5 @@
+node_modules
+src/env.js
+dist
+*.d.ts
+.env
